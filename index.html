@@ -1,18 +1,17 @@
 
-
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Marley Mathias Koch | Currículo</title>
 
-
     <style>
-{
+        * {
             box-sizing: border-box;
         }
-
 
         body {
             margin: 0;
@@ -22,29 +21,24 @@
             text-align: center;
         }
 
-
         header {
             padding: 75px 20px 45px;
         }
-
 
         h1 {
             font-size: 36px;
             margin-bottom: 10px;
         }
 
-
         header p {
             color: #b9c5d0;
         }
-
 
         .container {
             max-width: 800px;
             margin: auto;
             padding: 20px;
         }
-
 
         .cards {
             display: flex;
@@ -53,7 +47,6 @@
             flex-wrap: wrap;
         }
 
-
         .card {
             background: #1c2b38;
             padding: 30px;
@@ -61,11 +54,9 @@
             width: 300px;
         }
 
-
         .card h2 {
             color: #55b5e8;
         }
-
 
         .card a {
             display: inline-block;
@@ -77,23 +68,34 @@
             margin-top: 15px;
         }
 
-
         .card a:hover {
             background: #3698d5;
         }
-
 
         footer {
             padding: 35px;
             color: #8795a2;
             font-size: 13px;
         }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 45px 15px 25px;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+
+            .card {
+                width: 100%;
+            }
+        }
     </style>
+
 </head>
 
-
 <body>
-
 
     <header>
         <h1>Marley Mathias Koch</h1>
@@ -101,40 +103,49 @@
         <p>Apresentação profissional e oportunidades de carreira</p>
     </header>
 
-
     <main class="container">
-        <h2>Meus currículos</h2>
 
+        <h2>Meus currículos</h2>
 
         <div class="cards">
 
-
             <div class="card">
+
                 <h2>Elétrica</h2>
-                <p>Conheça meu currículo e minha trajetória profissional na área elétrica.</p>
-                <a href="Curriculo_Marley_Eletrica.html">
+
+                <p>
+                    Conheça meu currículo e minha trajetória
+                    profissional na área elétrica.
+                </p>
+
+                <a href="curriculo_marley_eletrica.html">
                     Visualizar currículo
                 </a>
-            </div>
 
+            </div>
 
             <div class="card">
+
                 <h2>Automação</h2>
-                <p>Conheça meu currículo e minha trajetória profissional na área de automação.</p>
-                <a href="Curriculo_Marley_Automacao.html">
+
+                <p>
+                    Conheça meu currículo e minha trajetória
+                    profissional na área de automação.
+                </p>
+
+                <a href="curriculo_marley_automacao.html">
                     Visualizar currículo
                 </a>
-            </div>
 
+            </div>
 
         </div>
-    </main>
 
+    </main>
 
     <footer>
         © 2026 Marley Mathias Koch
     </footer>
-
 
 </body>
 </html>
