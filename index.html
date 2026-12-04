@@ -1,151 +1,516 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marley Mathias Koch | Currículo Profissional</title>
 
-    <title>Marley Mathias Koch | Currículo</title>
+<style>
+:root {
+    --black: #171715;
+    --dark: #252520;
+    --cream: #e9dfcb;
+    --light: #f7f4ed;
+    --white: #fff;
+    --gray: #aaa69c;
+}
 
-    <style>
-        * {
-            box-sizing: border-box;
-        }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #101820;
-            color: white;
-            text-align: center;
-        }
+body {
+    background: var(--black);
+    color: var(--white);
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
 
-        header {
-            padding: 75px 20px 45px;
-        }
+header {
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #45433d;
+}
 
-        h1 {
-            font-size: 36px;
-            margin-bottom: 10px;
-        }
+.logo {
+    color: var(--cream);
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
 
-        header p {
-            color: #b9c5d0;
-        }
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
 
-        .container {
-            max-width: 800px;
-            margin: auto;
-            padding: 20px;
-        }
+nav a:hover {
+    color: var(--cream);
+}
 
-        .cards {
-            display: flex;
-            gap: 20px;
-            justify-content: center;
-            flex-wrap: wrap;
-        }
+.hero {
+    padding: 100px 10%;
+    min-height: 65vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
 
-        .card {
-            background: #1c2b38;
-            padding: 30px;
-            border-radius: 12px;
-            width: 300px;
-        }
+.tag {
+    color: var(--cream);
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
 
-        .card h2 {
-            color: #55b5e8;
-        }
+.hero h1 {
+    font-size: clamp(45px, 8vw, 85px);
+    line-height: 1.1;
+}
 
-        .card a {
-            display: inline-block;
-            background: #267bb5;
-            color: white;
-            text-decoration: none;
-            padding: 12px 22px;
-            border-radius: 7px;
-            margin-top: 15px;
-        }
+.hero h1 span {
+    color: var(--cream);
+}
 
-        .card a:hover {
-            background: #3698d5;
-        }
+.hero p {
+    color: var(--gray);
+    max-width: 650px;
+    margin-top: 25px;
+}
 
-        footer {
-            padding: 35px;
-            color: #8795a2;
-            font-size: 13px;
-        }
+.section {
+    padding: 75px 10%;
+}
 
-        @media (max-width: 600px) {
-            header {
-                padding: 45px 15px 25px;
-            }
+.section-title {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
 
-            h1 {
-                font-size: 28px;
-            }
+.subtitle {
+    color: var(--gray);
+    margin-bottom: 35px;
+}
 
-            .card {
-                width: 100%;
-            }
-        }
-    </style>
+.profile {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+}
 
+.profile img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.profile p {
+    color: var(--gray);
+    margin-top: 15px;
+}
+
+.cream-section {
+    background: var(--cream);
+    color: var(--black);
+}
+
+.cream-section .subtitle {
+    color: #625e54;
+}
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.skill {
+    background: var(--light);
+    padding: 25px;
+    border-radius: 7px;
+    border-left: 4px solid var(--black);
+}
+
+.skill h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.skill p {
+    color: #625e54;
+    font-size: 14px;
+}
+
+.images {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.image-card {
+    background: var(--dark);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.image-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.image-card div {
+    padding: 18px;
+}
+
+.image-card h3 {
+    color: var(--cream);
+    margin-bottom: 5px;
+}
+
+.image-card p {
+    color: var(--gray);
+    font-size: 13px;
+}
+
+.curriculum {
+    margin-bottom: 65px;
+}
+
+.curriculum h2 {
+    font-size: 30px;
+    color: var(--cream);
+    margin-bottom: 20px;
+}
+
+.curriculum p {
+    color: var(--gray);
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: var(--gray);
+    border-top: 1px solid #45433d;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0 7px;
+    }
+
+    .profile {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 55px 7%;
+    }
+}
+
+@media print {
+    body {
+        background: white;
+        color: black;
+    }
+
+    header, footer {
+        display: none;
+    }
+
+    .section {
+        break-inside: avoid;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <header>
-        <h1>Marley Mathias Koch</h1>
-        <p>Currículo profissional</p>
-        <p>Apresentação profissional e oportunidades de carreira</p>
-    </header>
+<header>
+    <div class="logo">MMK.</div>
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre mim</a>
+        <a href="#eletrica">Elétrica</a>
+        <a href="#automacao">Automação</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
 
-    <main class="container">
+<section class="hero" id="inicio">
+    <span class="tag">ELÉTRICA • AUTOMAÇÃO • TECNOLOGIA</span>
 
-        <h2>Meus currículos</h2>
+    <h1>
+        Marley<br>
+        <span>Mathias Koch.</span>
+    </h1>
 
-        <div class="cards">
+    <p>
+        Estudante de Aprendizagem Industrial, com conhecimentos
+        em elétrica, automação, montagem de circuitos e
+        ferramentas de desenho e simulação técnica.
+        Buscando desenvolver habilidades e crescer profissionalmente.
+    </p>
+</section>
 
-            <div class="card">
+<section class="section profile" id="sobre">
 
-                <h2>Elétrica</h2>
+    <div>
+        <h2 class="section-title">Sobre mim</h2>
 
-                <p>
-                    Conheça meu currículo e minha trajetória
-                    profissional na área elétrica.
-                </p>
+        <p>
+            Sou estudante de Aprendizagem Industrial no SENAI,
+            pela empresa Metisa. Tenho interesse nas áreas de
+            elétrica e automação industrial, buscando ampliar
+            meus conhecimentos técnicos e desenvolver novas
+            habilidades relacionadas à tecnologia e aos
+            processos industriais.
+        </p>
+    </div>
 
-                <a href="curriculo_marley_eletrica.html">
-                    Visualizar currículo
-                </a>
+    <img
+        src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=900"
+        alt="Ambiente de trabalho técnico industrial">
+</section>
 
-            </div>
+<section class="section cream-section" id="eletrica">
 
-            <div class="card">
+    <h2 class="section-title">01. Elétrica</h2>
 
-                <h2>Automação</h2>
+    <p class="subtitle">
+        Conhecimentos técnicos e habilidades na área elétrica.
+    </p>
 
-                <p>
-                    Conheça meu currículo e minha trajetória
-                    profissional na área de automação.
-                </p>
+    <div class="skills">
 
-                <a href="curriculo_marley_automacao.html">
-                    Visualizar currículo
-                </a>
-
-            </div>
-
+        <div class="skill">
+            <h3>NanoCAD</h3>
+            <p>
+                Aprendizagem de ferramentas de desenho técnico
+                e elaboração de projetos.
+            </p>
         </div>
 
-    </main>
+        <div class="skill">
+            <h3>AutoCAD</h3>
+            <p>
+                Conhecimentos em desenho técnico e
+                representação de projetos.
+            </p>
+        </div>
 
-    <footer>
-        © 2026 Marley Mathias Koch
-    </footer>
+        <div class="skill">
+            <h3>CADe SIMU</h3>
+            <p>
+                Aprendizagem e simulação de circuitos
+                e comandos elétricos.
+            </p>
+        </div>
+
+        <div class="skill">
+            <h3>Montagem de circuitos</h3>
+            <p>
+                Conhecimentos na montagem e conexão
+                de circuitos elétricos e eletrônicos.
+            </p>
+        </div>
+
+        <div class="skill">
+            <h3>Montagens elétricas</h3>
+            <p>
+                Noções de instalações, conexões
+                e montagem de componentes elétricos.
+            </p>
+        </div>
+
+        <div class="skill">
+            <h3>Instalações elétricas</h3>
+            <p>
+                Conhecimentos introdutórios em componentes
+                e sistemas de instalações elétricas.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section" id="automacao">
+
+    <h2 class="section-title">02. Automação Industrial</h2>
+
+    <p class="subtitle">
+        Ferramentas, tecnologias e conhecimentos de automação.
+    </p>
+
+    <div class="skills">
+
+        <div class="skill">
+            <h3>Arduino</h3>
+            <p>
+                Aprendizagem de programação e desenvolvimento
+                de projetos eletrônicos.
+            </p>
+        </div>
+
+        <div class="skill">
+            <h3>Tinkercad</h3>
+            <p>
+                Simulação de circuitos eletrônicos
+                e experimentação de componentes.
+            </p>
+        </div>
+
+        <div class="skill">
+            <h3>CADe SIMU</h3>
+            <p>
+                Simulação de circuitos elétricos
+                e comandos utilizados na automação.
+            </p>
+        </div>
+
+        <div class="skill">
+            <h3>CLPs</h3>
+            <p>
+                Conhecimentos introdutórios em controladores
+                lógicos programáveis e automação industrial.
+            </p>
+        </div>
+
+        <div class="skill">
+            <h3>Sensores</h3>
+            <p>
+                Conhecimentos sobre sensores e sua aplicação
+                em processos industriais.
+            </p>
+        </div>
+
+        <div class="skill">
+            <h3>Circuitos eletrônicos</h3>
+            <p>
+                Montagem, conexão e simulação
+                de circuitos eletrônicos.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section cream-section">
+
+    <h2 class="section-title">Ferramentas e tecnologias</h2>
+
+    <p class="subtitle">
+        Recursos utilizados durante o aprendizado técnico.
+    </p>
+
+    <div class="images">
+
+        <div class="image-card">
+            <img
+                src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=700"
+                alt="Painel elétrico industrial">
+            <div>
+                <h3>Elétrica Industrial</h3>
+                <p>Componentes, conexões e instalações elétricas.</p>
+            </div>
+        </div>
+
+        <div class="image-card">
+            <img
+                src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=700"
+                alt="Placa eletrônica">
+            <div>
+                <h3>Eletrônica</h3>
+                <p>Placas, componentes e montagem de circuitos.</p>
+            </div>
+        </div>
+
+        <div class="image-card">
+            <img
+                src="https://images.unsplash.com/photo-1555664424-778a1e5e1b48?w=700"
+                alt="Placa de desenvolvimento eletrônico">
+            <div>
+                <h3>Arduino</h3>
+                <p>Projetos eletrônicos e sistemas programáveis.</p>
+            </div>
+        </div>
+
+        <div class="image-card">
+            <img
+                src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?w=700"
+                alt="Equipamentos de automação">
+            <div>
+                <h3>Automação</h3>
+                <p>Tecnologia e processos industriais.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+
+    <h2 class="section-title">Competências e habilidades</h2>
+
+    <div class="skills">
+
+        <div class="skill">
+            <h3>Raciocínio lógico</h3>
+            <p>Análise e resolução de problemas.</p>
+        </div>
+
+        <div class="skill">
+            <h3>Trabalho em equipe</h3>
+            <p>Colaboração e comunicação.</p>
+        </div>
+
+        <div class="skill">
+            <h3>Aprendizagem contínua</h3>
+            <p>Interesse em adquirir novos conhecimentos.</p>
+        </div>
+
+        <div class="skill">
+            <h3>Comprometimento</h3>
+            <p>Responsabilidade e dedicação às atividades.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section cream-section" id="contato">
+
+    <h2 class="section-title">Contato</h2>
+
+    <p class="subtitle">
+        Informações para oportunidades profissionais.
+    </p>
+
+    <p>Localização: Santa Catarina - SC</p>
+    <p>Email: [Adicione seu email]</p>
+    <p>Telefone: [Adicione seu telefone]</p>
+
+</section>
+
+<footer>
+    © 2026 Marley Mathias Koch | Currículo Profissional
+</footer>
 
 </body>
 </html>
+
