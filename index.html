@@ -4,16 +4,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Marley Mathias Koch | Currículo Profissional</title>
 
 <style>
 :root {
-    --black: #171715;
-    --dark: #252520;
-    --cream: #e9dfcb;
-    --light: #f7f4ed;
-    --white: #fff;
-    --gray: #aaa69c;
+    --preto: #171715;
+    --escuro: #252520;
+    --creme: #e9dfcb;
+    --claro: #f7f4ed;
+    --branco: #ffffff;
+    --cinza: #aaa69c;
 }
 
 * {
@@ -22,15 +23,19 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    background: var(--black);
-    color: var(--white);
     font-family: Arial, sans-serif;
+    background: var(--preto);
+    color: var(--branco);
     line-height: 1.6;
 }
 
 header {
-    padding: 25px 8%;
+    padding: 22px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -38,190 +43,353 @@ header {
 }
 
 .logo {
-    color: var(--cream);
+    color: var(--creme);
     font-size: 24px;
     font-weight: bold;
     letter-spacing: 3px;
 }
 
+nav {
+    display: flex;
+    gap: 22px;
+}
+
 nav a {
     color: white;
     text-decoration: none;
-    margin-left: 22px;
-    font-size: 14px;
+    font-size: 13px;
 }
 
 nav a:hover {
-    color: var(--cream);
+    color: var(--creme);
 }
 
-.hero {
-    padding: 100px 10%;
-    min-height: 65vh;
+/* TELA INICIAL */
+
+.inicio {
+    min-height: 85vh;
+    padding: 80px 8%;
     display: flex;
     flex-direction: column;
     justify-content: center;
+    align-items: center;
+    text-align: center;
 }
 
 .tag {
-    color: var(--cream);
-    letter-spacing: 3px;
-    font-size: 13px;
+    color: var(--creme);
+    letter-spacing: 4px;
+    font-size: 12px;
     margin-bottom: 20px;
 }
 
-.hero h1 {
-    font-size: clamp(45px, 8vw, 85px);
+.inicio h1 {
+    font-size: clamp(40px, 7vw, 75px);
     line-height: 1.1;
 }
 
-.hero h1 span {
-    color: var(--cream);
+.inicio h1 span {
+    color: var(--creme);
+}
+
+.inicio p {
+    color: var(--cinza);
+    max-width: 600px;
+    margin: 20px auto 40px;
+}
+
+.escolhas {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(250px, 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 850px;
+}
+
+.opcao {
+    background: var(--creme);
+    color: var(--preto);
+    padding: 35px;
+    border-radius: 8px;
+    text-align: left;
+    transition: .3s;
+}
+
+.opcao:hover {
+    transform: translateY(-7px);
+}
+
+.opcao .numero {
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.opcao h2 {
+    font-size: 28px;
+    margin: 15px 0;
+}
+
+.opcao p {
+    color: #625e54;
+    margin-bottom: 20px;
+}
+
+.opcao button {
+    background: var(--preto);
+    color: white;
+    padding: 13px 22px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.opcao button:hover {
+    background: #49463e;
+}
+
+/* CURRÍCULOS */
+
+.curriculo {
+    display: none;
+}
+
+.curriculo.ativo {
+    display: block;
+}
+
+.hero {
+    padding: 65px 10%;
+    background: var(--escuro);
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 5vw, 60px);
+    line-height: 1.1;
+    color: var(--creme);
+}
+
+.hero h2 {
+    font-size: 15px;
+    letter-spacing: 3px;
+    margin: 15px 0;
+    font-weight: normal;
 }
 
 .hero p {
-    color: var(--gray);
-    max-width: 650px;
-    margin-top: 25px;
+    color: var(--cinza);
+    margin-top: 15px;
 }
 
-.section {
-    padding: 75px 10%;
-}
-
-.section-title {
-    font-size: 32px;
-    margin-bottom: 12px;
-}
-
-.subtitle {
-    color: var(--gray);
-    margin-bottom: 35px;
-}
-
-.profile {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 35px;
-    align-items: center;
-}
-
-.profile img {
+.hero img {
     width: 100%;
-    height: 300px;
+    height: 280px;
     object-fit: cover;
     border-radius: 8px;
 }
 
-.profile p {
-    color: var(--gray);
-    margin-top: 15px;
+.voltar {
+    display: inline-block;
+    color: var(--creme);
+    margin: 25px 10%;
+    text-decoration: none;
+    border: 1px solid var(--creme);
+    padding: 9px 18px;
+    border-radius: 4px;
 }
 
-.cream-section {
-    background: var(--cream);
-    color: var(--black);
+.voltar:hover {
+    background: var(--creme);
+    color: var(--preto);
 }
 
-.cream-section .subtitle {
-    color: #625e54;
+.secao {
+    padding: 65px 10%;
 }
 
-.skills {
+.titulo {
+    font-size: 29px;
+    color: var(--creme);
+    margin-bottom: 12px;
+}
+
+.subtitulo {
+    color: var(--cinza);
+    margin-bottom: 30px;
+}
+
+.bloco {
+    margin-bottom: 35px;
+}
+
+.bloco h3 {
+    color: var(--creme);
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.bloco p {
+    color: var(--cinza);
+}
+
+.dados {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 20px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
 }
 
-.skill {
-    background: var(--light);
-    padding: 25px;
+.dado {
+    padding: 17px;
+    background: var(--escuro);
+    border-left: 3px solid var(--creme);
+    border-radius: 4px;
+}
+
+.dado strong {
+    display: block;
+    color: var(--creme);
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.dado span {
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: var(--escuro);
+    padding: 23px;
     border-radius: 7px;
-    border-left: 4px solid var(--black);
+    border-bottom: 3px solid var(--creme);
 }
 
-.skill h3 {
+.card h3 {
+    color: var(--creme);
     margin-bottom: 10px;
-    font-size: 18px;
+    font-size: 17px;
 }
 
-.skill p {
-    color: #625e54;
+.card p {
+    color: var(--cinza);
     font-size: 14px;
 }
 
-.images {
+.formacao {
+    background: var(--creme);
+    color: var(--preto);
+}
+
+.formacao .titulo {
+    color: var(--preto);
+}
+
+.formacao .subtitulo {
+    color: #625e54;
+}
+
+.formacao .bloco {
+    border-left: 3px solid var(--preto);
+    padding-left: 20px;
+}
+
+.formacao .bloco h3 {
+    color: var(--preto);
+}
+
+.formacao .bloco p {
+    color: #625e54;
+}
+
+.imagens {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 20px;
 }
 
-.image-card {
-    background: var(--dark);
-    border-radius: 8px;
+.imagem-card {
+    background: var(--escuro);
     overflow: hidden;
+    border-radius: 8px;
 }
 
-.image-card img {
+.imagem-card img {
     width: 100%;
-    height: 190px;
+    height: 180px;
     object-fit: cover;
-    display: block;
 }
 
-.image-card div {
+.imagem-card div {
     padding: 18px;
 }
 
-.image-card h3 {
-    color: var(--cream);
-    margin-bottom: 5px;
+.imagem-card h3 {
+    color: var(--creme);
 }
 
-.image-card p {
-    color: var(--gray);
+.imagem-card p {
+    color: var(--cinza);
     font-size: 13px;
 }
 
-.curriculum {
-    margin-bottom: 65px;
-}
-
-.curriculum h2 {
-    font-size: 30px;
-    color: var(--cream);
-    margin-bottom: 20px;
-}
-
-.curriculum p {
-    color: var(--gray);
+.botao-imprimir {
+    background: var(--creme);
+    color: var(--preto);
+    padding: 14px 25px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 25px;
 }
 
 footer {
     text-align: center;
     padding: 30px;
-    color: var(--gray);
+    color: var(--cinza);
     border-top: 1px solid #45433d;
 }
+
+/* RESPONSIVIDADE */
 
 @media(max-width: 700px) {
     header {
         flex-direction: column;
-        gap: 20px;
+        gap: 18px;
     }
 
-    nav a {
-        margin: 0 7px;
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
     }
 
-    .profile {
+    .escolhas,
+    .hero,
+    .dados {
         grid-template-columns: 1fr;
     }
 
-    .section {
-        padding: 55px 7%;
+    .hero {
+        padding: 45px 8%;
+    }
+
+    .secao {
+        padding: 45px 8%;
     }
 }
+
+/* IMPRESSÃO */
 
 @media print {
     body {
@@ -229,12 +397,52 @@ footer {
         color: black;
     }
 
-    header, footer {
-        display: none;
+    header, footer, .inicio, .voltar,
+    .botao-imprimir {
+        display: none !important;
     }
 
-    .section {
+    .curriculo {
+        display: none !important;
+    }
+
+    .curriculo.ativo {
+        display: block !important;
+    }
+
+    .hero, .secao, .formacao {
+        background: white !important;
+        color: black !important;
+        padding: 25px;
         break-inside: avoid;
+    }
+
+    .hero h1, .hero h2,
+    .titulo, .bloco h3,
+    .card h3, .imagem-card h3 {
+        color: black !important;
+    }
+
+    .hero p, .bloco p,
+    .card p, .imagem-card p {
+        color: #444 !important;
+    }
+
+    .card, .dado, .imagem-card {
+        background: white !important;
+        border: 1px solid #ccc;
+    }
+
+    .dado strong {
+        color: black;
+    }
+
+    .dado span {
+        color: black;
+    }
+
+    img {
+        max-width: 100%;
     }
 }
 </style>
@@ -244,273 +452,529 @@ footer {
 
 <header>
     <div class="logo">MMK.</div>
+
     <nav>
         <a href="#inicio">Início</a>
-        <a href="#sobre">Sobre mim</a>
-        <a href="#eletrica">Elétrica</a>
-        <a href="#automacao">Automação</a>
         <a href="#contato">Contato</a>
     </nav>
 </header>
 
-<section class="hero" id="inicio">
-    <span class="tag">ELÉTRICA • AUTOMAÇÃO • TECNOLOGIA</span>
+<!-- ESCOLHA DO CURRÍCULO -->
+
+<section class="inicio" id="inicio">
+
+    <span class="tag">CURRÍCULO PROFISSIONAL</span>
 
     <h1>
-        Marley<br>
-        <span>Mathias Koch.</span>
+        Marley Mathias<br>
+        <span>Koch.</span>
     </h1>
 
     <p>
-        Estudante de Aprendizagem Industrial, com conhecimentos
-        em elétrica, automação, montagem de circuitos e
-        ferramentas de desenho e simulação técnica.
-        Buscando desenvolver habilidades e crescer profissionalmente.
+        Selecione a área profissional desejada
+        para visualizar meu currículo.
     </p>
+
+    <div class="escolhas">
+
+        <div class="opcao">
+            <span class="numero">01 / ELÉTRICA</span>
+            <h2>Área Elétrica</h2>
+
+            <p>
+                Conhecimentos em fundamentos de eletricidade,
+                circuitos, montagens elétricas e desenho técnico.
+            </p>
+
+            <button onclick="mostrarCurriculo('eletrica')">
+                VER CURRÍCULO →
+            </button>
+        </div>
+
+        <div class="opcao">
+            <span class="numero">02 / AUTOMAÇÃO</span>
+            <h2>Automação Industrial</h2>
+
+            <p>
+                Conhecimentos em Arduino, Tinkercad,
+                circuitos eletrônicos e tecnologias industriais.
+            </p>
+
+            <button onclick="mostrarCurriculo('automacao')">
+                VER CURRÍCULO →
+            </button>
+        </div>
+
+    </div>
 </section>
 
-<section class="section profile" id="sobre">
+<!-- CURRÍCULO DE ELÉTRICA -->
+
+<main class="curriculo" id="eletrica">
+
+<a href="#inicio" class="voltar">← Voltar aos currículos</a>
+
+<section class="hero">
 
     <div>
-        <h2 class="section-title">Sobre mim</h2>
+        <span class="tag">CURRÍCULO PROFISSIONAL | ELÉTRICA</span>
+
+        <h1>Marley Mathias Koch</h1>
+
+        <h2>ESTUDANTE DE ELÉTRICA E APOIO INDUSTRIAL</h2>
 
         <p>
-            Sou estudante de Aprendizagem Industrial no SENAI,
-            pela empresa Metisa. Tenho interesse nas áreas de
-            elétrica e automação industrial, buscando ampliar
-            meus conhecimentos técnicos e desenvolver novas
-            habilidades relacionadas à tecnologia e aos
-            processos industriais.
+            Estudante do curso de Elétrica e Apoio Industrial,
+            contratado pela empresa Metisa por meio do programa
+            de Aprendizagem Industrial do SENAI. Possuo conhecimentos
+            básicos de eletricidade e interesse em desenvolver
+            habilidades na área elétrica e industrial.
         </p>
     </div>
 
     <img
-        src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=900"
-        alt="Ambiente de trabalho técnico industrial">
+    src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=900"
+    alt="Instalações elétricas industriais">
+
 </section>
 
-<section class="section cream-section" id="eletrica">
+<section class="secao" id="contato">
 
-    <h2 class="section-title">01. Elétrica</h2>
+    <h2 class="titulo">Dados pessoais e contato</h2>
 
-    <p class="subtitle">
-        Conhecimentos técnicos e habilidades na área elétrica.
-    </p>
+    <div class="dados">
 
-    <div class="skills">
+        <div class="dado">
+            <strong>NOME</strong>
+            <span>Marley Mathias Koch</span>
+        </div>
 
-        <div class="skill">
+        <div class="dado">
+            <strong>ENDEREÇO</strong>
+            <span>Santa Catarina / Bairro Pomeranos / Rua Abilio Vicente</span>
+        </div>
+
+        <div class="dado">
+            <strong>EMAIL</strong>
+            <span>m0rley11.2011.koch@gmail.com</span>
+        </div>
+
+        <div class="dado">
+            <strong>TELEFONE</strong>
+            <span>47 99112-6380</span>
+        </div>
+
+    </div>
+</section>
+
+<section class="secao formacao">
+
+    <h2 class="titulo">Formação acadêmica</h2>
+
+    <div class="bloco">
+        <h3>Escola Municipal Erwin Prade</h3>
+        <p>Ensino Fundamental completo</p>
+        <p>Período: 2017 – 2026</p>
+    </div>
+
+    <div class="bloco">
+        <h3>SENAI – Aprendizagem Industrial</h3>
+        <p>Curso: Elétrica e Apoio Industrial</p>
+        <p>Empresa contratante: Metisa</p>
+        <p>Período: 22/01/2026 – 11/12/2026</p>
+    </div>
+
+</section>
+
+<section class="secao">
+
+    <h2 class="titulo">Experiências e programas profissionais</h2>
+
+    <div class="bloco">
+        <h3>Mecatrônica – Programa de Iniciação Profissional Nível III</h3>
+        <p>
+            Participação em programa de iniciação profissional
+            voltado à área de mecatrônica.
+        </p>
+    </div>
+
+    <div class="bloco">
+        <h3>Aprendizagem Industrial – SENAI / Metisa</h3>
+        <p>
+            Formação em Fundamentos de Eletricidade,
+            Automação e Processos Industriais.
+        </p>
+        <p>Período: 22/01/2026 – 11/12/2026</p>
+    </div>
+
+</section>
+
+<section class="secao">
+
+    <h2 class="titulo">Cursos e conhecimentos complementares</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Tecnologias da Indústria 4.0</h3>
+            <p>Conteúdos relacionados às tecnologias aplicadas à Automação Industrial.</p>
+        </div>
+
+        <div class="card">
+            <h3>IA na Prática</h3>
+            <p>Fundamentos da Inteligência Artificial.</p>
+        </div>
+
+        <div class="card">
             <h3>NanoCAD</h3>
-            <p>
-                Aprendizagem de ferramentas de desenho técnico
-                e elaboração de projetos.
-            </p>
+            <p>Aprendizagem de ferramentas de desenho técnico.</p>
         </div>
 
-        <div class="skill">
-            <h3>AutoCAD</h3>
-            <p>
-                Conhecimentos em desenho técnico e
-                representação de projetos.
-            </p>
-        </div>
-
-        <div class="skill">
+        <div class="card">
             <h3>CADe SIMU</h3>
-            <p>
-                Aprendizagem e simulação de circuitos
-                e comandos elétricos.
-            </p>
+            <p>Aprendizagem e simulação de circuitos e comandos elétricos.</p>
         </div>
 
-        <div class="skill">
+    </div>
+</section>
+
+<section class="secao formacao">
+
+    <h2 class="titulo">Conhecimentos técnicos</h2>
+
+    <div class="cards">
+
+        <div class="card">
             <h3>Montagem de circuitos</h3>
-            <p>
-                Conhecimentos na montagem e conexão
-                de circuitos elétricos e eletrônicos.
-            </p>
+            <p>Conhecimentos na montagem e conexão de circuitos elétricos e eletrônicos.</p>
         </div>
 
-        <div class="skill">
+        <div class="card">
             <h3>Montagens elétricas</h3>
-            <p>
-                Noções de instalações, conexões
-                e montagem de componentes elétricos.
-            </p>
+            <p>Noções de instalações, conexões e montagem de componentes elétricos.</p>
         </div>
 
-        <div class="skill">
-            <h3>Instalações elétricas</h3>
-            <p>
-                Conhecimentos introdutórios em componentes
-                e sistemas de instalações elétricas.
-            </p>
+        <div class="card">
+            <h3>Desenho técnico</h3>
+            <p>Aprendizagem de ferramentas digitais para representação técnica.</p>
+        </div>
+
+        <div class="card">
+            <h3>Fundamentos de eletricidade</h3>
+            <p>Conhecimentos básicos adquiridos durante a formação profissional.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="secao">
+
+    <h2 class="titulo">Imagens ilustrativas da área</h2>
+
+    <div class="imagens">
+
+        <div class="imagem-card">
+            <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=700" alt="Instalação elétrica">
+            <div>
+                <h3>Instalações elétricas</h3>
+                <p>Componentes e sistemas elétricos.</p>
+            </div>
+        </div>
+
+        <div class="imagem-card">
+            <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=700" alt="Painel elétrico">
+            <div>
+                <h3>Painéis elétricos</h3>
+                <p>Equipamentos e componentes industriais.</p>
+            </div>
+        </div>
+
+        <div class="imagem-card">
+            <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=700" alt="Trabalho técnico">
+            <div>
+                <h3>Área industrial</h3>
+                <p>Conhecimentos técnicos e processos industriais.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <button class="botao-imprimir" onclick="window.print()">
+        IMPRIMIR / SALVAR EM PDF
+    </button>
+
+</section>
+
+<footer>
+    Marley Mathias Koch | Currículo de Elétrica
+</footer>
+
+</main>
+
+<!-- CURRÍCULO DE AUTOMAÇÃO -->
+
+<main class="curriculo" id="automacao">
+
+<a href="#inicio" class="voltar">← Voltar aos currículos</a>
+
+<section class="hero">
+
+    <div>
+        <span class="tag">CURRÍCULO PROFISSIONAL | AUTOMAÇÃO</span>
+
+        <h1>Marley Mathias Koch</h1>
+
+        <h2>ESTUDANTE DE AUTOMAÇÃO E APOIO INDUSTRIAL</h2>
+
+        <p>
+            Estudante do curso de Elétrica e Apoio Industrial,
+            contratado pela empresa Metisa por meio da Aprendizagem
+            Industrial do SENAI. Possuo conhecimentos básicos
+            de eletricidade e interesse em automação, circuitos
+            eletrônicos e tecnologias industriais.
+        </p>
+    </div>
+
+    <img
+    src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=900"
+    alt="Equipamentos tecnológicos industriais">
+
+</section>
+
+<section class="secao">
+
+    <h2 class="titulo">Dados pessoais e contato</h2>
+
+    <div class="dados">
+
+        <div class="dado">
+            <strong>NOME</strong>
+            <span>Marley Mathias Koch</span>
+        </div>
+
+        <div class="dado">
+            <strong>ENDEREÇO</strong>
+            <span>Santa Catarina / Bairro Pomeranos / Rua Abilio Vicente</span>
+        </div>
+
+        <div class="dado">
+            <strong>EMAIL</strong>
+            <span>m0rley11.2011.koch@gmail.com</span>
+        </div>
+
+        <div class="dado">
+            <strong>TELEFONE</strong>
+            <span>47 99112-6380</span>
         </div>
 
     </div>
 </section>
 
-<section class="section" id="automacao">
+<section class="secao formacao">
 
-    <h2 class="section-title">02. Automação Industrial</h2>
+    <h2 class="titulo">Formação acadêmica</h2>
 
-    <p class="subtitle">
-        Ferramentas, tecnologias e conhecimentos de automação.
-    </p>
+    <div class="bloco">
+        <h3>Escola Municipal Erwin Prade</h3>
+        <p>Ensino Fundamental completo</p>
+        <p>Período: 2017 – 2026</p>
+    </div>
 
-    <div class="skills">
+    <div class="bloco">
+        <h3>SENAI – Aprendizagem Industrial</h3>
+        <p>Curso: Elétrica e Apoio Industrial</p>
+        <p>Empresa contratante: Metisa</p>
+        <p>Período: 22/01/2026 – 11/12/2026</p>
+    </div>
 
-        <div class="skill">
+</section>
+
+<section class="secao">
+
+    <h2 class="titulo">Experiências e programas profissionais</h2>
+
+    <div class="bloco">
+        <h3>Mecatrônica – Programa de Iniciação Profissional Nível III</h3>
+        <p>
+            Participação em programa de iniciação profissional
+            voltado à mecatrônica.
+        </p>
+    </div>
+
+    <div class="bloco">
+        <h3>Aprendizagem Industrial – SENAI / Metisa</h3>
+        <p>
+            Formação em Fundamentos de Eletricidade,
+            Automação e Processos Industriais.
+        </p>
+        <p>Período: 22/01/2026 – 11/12/2026</p>
+    </div>
+
+</section>
+
+<section class="secao">
+
+    <h2 class="titulo">Cursos e conhecimentos complementares</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Tecnologias da Indústria 4.0</h3>
+            <p>Conteúdos relacionados à aplicação de tecnologias na Automação Industrial.</p>
+        </div>
+
+        <div class="card">
+            <h3>IA na Prática</h3>
+            <p>Fundamentos da Inteligência Artificial.</p>
+        </div>
+
+        <div class="card">
+            <h3>Mecatrônica</h3>
+            <p>Programa de Iniciação Profissional Nível III.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="secao formacao">
+
+    <h2 class="titulo">Conhecimentos técnicos</h2>
+
+    <div class="cards">
+
+        <div class="card">
             <h3>Arduino</h3>
-            <p>
-                Aprendizagem de programação e desenvolvimento
-                de projetos eletrônicos.
-            </p>
+            <p>Aprendizagem de programação e desenvolvimento de projetos eletrônicos.</p>
         </div>
 
-        <div class="skill">
+        <div class="card">
             <h3>Tinkercad</h3>
-            <p>
-                Simulação de circuitos eletrônicos
-                e experimentação de componentes.
-            </p>
+            <p>Aprendizagem e simulação de circuitos eletrônicos.</p>
         </div>
 
-        <div class="skill">
+        <div class="card">
             <h3>CADe SIMU</h3>
-            <p>
-                Simulação de circuitos elétricos
-                e comandos utilizados na automação.
-            </p>
+            <p>Simulação de circuitos e comandos elétricos.</p>
         </div>
 
-        <div class="skill">
-            <h3>CLPs</h3>
-            <p>
-                Conhecimentos introdutórios em controladores
-                lógicos programáveis e automação industrial.
-            </p>
+        <div class="card">
+            <h3>NanoCAD</h3>
+            <p>Aprendizagem de ferramentas de desenho técnico.</p>
         </div>
 
-        <div class="skill">
-            <h3>Sensores</h3>
-            <p>
-                Conhecimentos sobre sensores e sua aplicação
-                em processos industriais.
-            </p>
+        <div class="card">
+            <h3>Montagem de circuitos</h3>
+            <p>Conhecimentos na montagem e conexão de circuitos elétricos e eletrônicos.</p>
         </div>
 
-        <div class="skill">
-            <h3>Circuitos eletrônicos</h3>
-            <p>
-                Montagem, conexão e simulação
-                de circuitos eletrônicos.
-            </p>
+        <div class="card">
+            <h3>Montagens elétricas</h3>
+            <p>Noções de instalações e montagem de componentes elétricos.</p>
+        </div>
+
+        <div class="card">
+            <h3>Automação Industrial</h3>
+            <p>Fundamentos de automação e processos industriais estudados na formação.</p>
         </div>
 
     </div>
+
 </section>
 
-<section class="section cream-section">
+<section class="secao">
 
-    <h2 class="section-title">Ferramentas e tecnologias</h2>
+    <h2 class="titulo">Ferramentas e tecnologias</h2>
 
-    <p class="subtitle">
-        Recursos utilizados durante o aprendizado técnico.
-    </p>
+    <div class="imagens">
 
-    <div class="images">
-
-        <div class="image-card">
-            <img
-                src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=700"
-                alt="Painel elétrico industrial">
-            <div>
-                <h3>Elétrica Industrial</h3>
-                <p>Componentes, conexões e instalações elétricas.</p>
-            </div>
-        </div>
-
-        <div class="image-card">
-            <img
-                src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=700"
-                alt="Placa eletrônica">
-            <div>
-                <h3>Eletrônica</h3>
-                <p>Placas, componentes e montagem de circuitos.</p>
-            </div>
-        </div>
-
-        <div class="image-card">
-            <img
-                src="https://images.unsplash.com/photo-1555664424-778a1e5e1b48?w=700"
-                alt="Placa de desenvolvimento eletrônico">
+        <div class="imagem-card">
+            <img src="https://images.unsplash.com/photo-1555664424-778a1e5e1b48?w=700" alt="Placa Arduino">
             <div>
                 <h3>Arduino</h3>
-                <p>Projetos eletrônicos e sistemas programáveis.</p>
+                <p>Projetos e circuitos eletrônicos.</p>
             </div>
         </div>
 
-        <div class="image-card">
-            <img
-                src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?w=700"
-                alt="Equipamentos de automação">
+        <div class="imagem-card">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=700" alt="Componentes eletrônicos">
+            <div>
+                <h3>Eletrônica</h3>
+                <p>Componentes e montagem de circuitos.</p>
+            </div>
+        </div>
+
+        <div class="imagem-card">
+            <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?w=700" alt="Automação industrial">
             <div>
                 <h3>Automação</h3>
-                <p>Tecnologia e processos industriais.</p>
+                <p>Tecnologia aplicada aos processos industriais.</p>
             </div>
         </div>
 
     </div>
+
 </section>
 
-<section class="section">
+<section class="secao formacao">
 
-    <h2 class="section-title">Competências e habilidades</h2>
+    <h2 class="titulo">Competências e habilidades</h2>
 
-    <div class="skills">
+    <div class="cards">
 
-        <div class="skill">
+        <div class="card">
             <h3>Raciocínio lógico</h3>
-            <p>Análise e resolução de problemas.</p>
+            <p>Interesse em análise e resolução de problemas.</p>
         </div>
 
-        <div class="skill">
+        <div class="card">
             <h3>Trabalho em equipe</h3>
-            <p>Colaboração e comunicação.</p>
+            <p>Colaboração e comunicação nas atividades.</p>
         </div>
 
-        <div class="skill">
+        <div class="card">
             <h3>Aprendizagem contínua</h3>
-            <p>Interesse em adquirir novos conhecimentos.</p>
+            <p>Interesse em adquirir novos conhecimentos técnicos.</p>
         </div>
 
-        <div class="skill">
+        <div class="card">
             <h3>Comprometimento</h3>
             <p>Responsabilidade e dedicação às atividades.</p>
         </div>
 
     </div>
-</section>
 
-<section class="section cream-section" id="contato">
-
-    <h2 class="section-title">Contato</h2>
-
-    <p class="subtitle">
-        Informações para oportunidades profissionais.
-    </p>
-
-    <p>Localização: Santa Catarina - SC</p>
-    <p>Email: [Adicione seu email]</p>
-    <p>Telefone: [Adicione seu telefone]</p>
+    <button class="botao-imprimir" onclick="window.print()">
+        IMPRIMIR / SALVAR EM PDF
+    </button>
 
 </section>
 
 <footer>
-    © 2026 Marley Mathias Koch | Currículo Profissional
+    Marley Mathias Koch | Currículo de Automação Industrial
 </footer>
+
+</main>
+
+<script>
+
+function mostrarCurriculo(area) {
+
+    document.querySelectorAll('.curriculo').forEach(function(item) {
+        item.classList.remove('ativo');
+    });
+
+    document.getElementById('inicio').style.display = 'none';
+
+    document.getElementById(area).classList.add('ativo');
+
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
+}
+
+</script>
 
 </body>
 </html>
-
