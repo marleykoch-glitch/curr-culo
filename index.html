@@ -1,85 +1,140 @@
 
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meu Currículo</title>
+    <title>Marley Mathias Koch | Currículo</title>
+
 
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #f0f2f5;
-            color: #263445;
-            margin: 0;
+{
+            box-sizing: border-box;
         }
 
-        header {
-            background: #142b46;
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #101820;
             color: white;
             text-align: center;
-            padding: 40px;
         }
 
-        main {
+
+        header {
+            padding: 75px 20px 45px;
+        }
+
+
+        h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+
+        header p {
+            color: #b9c5d0;
+        }
+
+
+        .container {
             max-width: 800px;
-            margin: 30px auto;
+            margin: auto;
             padding: 20px;
         }
 
-        section {
-            background: white;
-            padding: 20px;
-            margin-bottom: 20px;
-            border-radius: 10px;
+
+        .cards {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
         }
 
-        h2 {
-            color: #1765a0;
+
+        .card {
+            background: #1c2b38;
+            padding: 30px;
+            border-radius: 12px;
+            width: 300px;
+        }
+
+
+        .card h2 {
+            color: #55b5e8;
+        }
+
+
+        .card a {
+            display: inline-block;
+            background: #267bb5;
+            color: white;
+            text-decoration: none;
+            padding: 12px 22px;
+            border-radius: 7px;
+            margin-top: 15px;
+        }
+
+
+        .card a:hover {
+            background: #3698d5;
+        }
+
+
+        footer {
+            padding: 35px;
+            color: #8795a2;
+            font-size: 13px;
         }
     </style>
 </head>
 
+
 <body>
 
-<header>
-    <h1>SEU NOME COMPLETO</h1>
-    <p>Estudante de Elétrica e Automação Industrial</p>
-</header>
 
-<main>
+    <header>
+        <h1>Marley Mathias Koch</h1>
+        <p>Currículo profissional</p>
+        <p>Apresentação profissional e oportunidades de carreira</p>
+    </header>
 
-    <section>
-        <h2>Sobre mim</h2>
-        <p>Escreva aqui uma apresentação sobre você.</p>
-    </section>
 
-    <section>
-        <h2>Formação</h2>
-        <p>Adicione seus cursos e sua formação acadêmica.</p>
-    </section>
+    <main class="container">
+        <h2>Meus currículos</h2>
 
-    <section>
-        <h2>Elétrica</h2>
-        <p>Adicione seus conhecimentos na área elétrica.</p>
-    </section>
 
-    <section>
-        <h2>Automação Industrial</h2>
-        <p>Adicione seus conhecimentos em automação.</p>
-    </section>
+        <div class="cards">
 
-    <section>
-        <h2>Competências</h2>
-        <p>Adicione suas habilidades e qualidades profissionais.</p>
-    </section>
 
-    <section>
-        <h2>Contato</h2>
-        <p>Adicione seu e-mail profissional.</p>
-    </section>
+            <div class="card">
+                <h2>Elétrica</h2>
+                <p>Conheça meu currículo e minha trajetória profissional na área elétrica.</p>
+                <a href="Curriculo_Marley_Eletrica.html">
+                    Visualizar currículo
+                </a>
+            </div>
 
-</main>
+
+            <div class="card">
+                <h2>Automação</h2>
+                <p>Conheça meu currículo e minha trajetória profissional na área de automação.</p>
+                <a href="Curriculo_Marley_Automacao.html">
+                    Visualizar currículo
+                </a>
+            </div>
+
+
+        </div>
+    </main>
+
+
+    <footer>
+        © 2026 Marley Mathias Koch
+    </footer>
+
 
 </body>
 </html>
